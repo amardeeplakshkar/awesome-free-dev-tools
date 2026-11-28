@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-25-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-27-orange.svg)]()
 
 > Free developer tools, no credit card. Curated, simple, and free to use - one line per entry.
 
@@ -27,6 +27,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [JSONPlaceholder](https://jsonplaceholder.typicode.com/) | Free fake REST API for testing |
 | [Swagger Editor](https://editor.swagger.io/) | Design and validate OpenAPI specs |
 | [TestSprite](https://www.testsprite.com/pricing) | AI testing agent that checks web apps end to end, free plan with 150 credits a month and no card required |
+| [Periscope](https://www.getperiscope.ai/pricing) | Turns a task in any software into a REST or MCP endpoint that an agent runs on its own cloud desktop - free plan with 10 runs a week, no card needed |
 
 ## Everyday Utilities
 | Tool | What it does |
@@ -42,6 +43,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [BestJSON](https://bestjson.com/) | Format, validate, repair, compare and query JSON locally in the browser |
 | [MicroTools](https://tools.splitlight.ai) | 18+ free developer utilities that run in the browser, no sign-up |
 | [Postmaster of Puppets](https://postmasterofpuppets.com/) | Check if anyone can send email as your domain from its MX, SPF, DKIM and DMARC records |
+| [SimDrop](https://rxliuli.com/project/sim-drop/) | Puts every running iOS simulator in the Finder sidebar so you can drag files in and out - free and open source |
 
 ## Code Playgrounds
 | Tool | What it does |
