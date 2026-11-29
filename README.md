@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-27-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-28-orange.svg)]()
 
 > Free developer tools, no credit card. Curated, simple, and free to use - one line per entry.
 
@@ -44,6 +44,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [MicroTools](https://tools.splitlight.ai) | 18+ free developer utilities that run in the browser, no sign-up |
 | [Postmaster of Puppets](https://postmasterofpuppets.com/) | Check if anyone can send email as your domain from its MX, SPF, DKIM and DMARC records |
 | [SimDrop](https://rxliuli.com/project/sim-drop/) | Puts every running iOS simulator in the Finder sidebar so you can drag files in and out - free and open source |
+| [Ceshousu Dev & Contrast Tools](https://ceshousu.com/en/collections/developer-typing-and-coding-drills/) | Free browser-based code typing speed benchmark, mechanical keyboard chatter check, and WCAG 2.2 color contrast tester |
 
 ## Code Playgrounds
 | Tool | What it does |
