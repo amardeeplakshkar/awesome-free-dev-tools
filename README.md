@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-28-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-29-orange.svg)]()
 
 > Free developer tools, no credit card. Curated, simple, and free to use - one line per entry.
 
@@ -60,6 +60,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Supabase](https://supabase.com/) | Free Postgres and auth |
 | [Cloudflare](https://www.cloudflare.com/) | DNS, CDN and Workers on a free plan |
 | [Strict](https://strict.ai) | Turn spare Mac and Linux machines into self-hosted GitHub Actions runners, free forever |
+| [Tallhorn](https://tallhorn.app) | Native MongoDB client for Mac - free version with document browser, queries, pipelines and explain plans, no account |
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the tool must be free, no credit card required. No trial-only tools. One entry per tool.
