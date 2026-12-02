@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-32-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-33-orange.svg)]()
 
 > Free developer tools, no credit card. Curated, simple, and free to use - one line per entry.
 
@@ -48,8 +48,10 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [SimDrop](https://rxliuli.com/project/sim-drop/) | Puts every running iOS simulator in the Finder sidebar so you can drag files in and out - free and open source |
 | [Ceshousu Dev & Contrast Tools](https://ceshousu.com/en/collections/developer-typing-and-coding-drills/) | Free browser-based code typing speed benchmark, mechanical keyboard chatter check, and WCAG 2.2 color contrast tester |
 | [OpenDesigner](https://opendesigner.dev/) | Design token engine for AI assistants, free and open source 
+| [ZAR](https://github.com/brmmm3/zar-rs) | Rust archive format and tools with parallel Zstandard compression, commit-based history, deduplication and encryption |
 
 ## Code Playgrounds
+
 | Tool | What it does |
 | --- | --- |
 | [CodePen](https://codepen.io/) | Frontend playground with live preview |
