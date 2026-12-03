@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-33-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-34-orange.svg)]()
 
 > Free developer tools, no credit card. Curated, simple, and free to use - one line per entry.
 
@@ -29,7 +29,9 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [TestSprite](https://www.testsprite.com/pricing) | AI testing agent that checks web apps end to end, free plan with 150 credits a month and no card required |
 | [Periscope](https://www.getperiscope.ai/pricing) | Turns a task in any software into a REST or MCP endpoint that an agent runs on its own cloud desktop - free plan with 10 runs a week, no card needed | 
 | [curlr](https://curlr-wine.vercel.app/) | Fast keyboard-first API client for macOS, Windows and Linux |   
+| [Phanera](https://www.phanera.com) | AI personas usability test your live website in real browsers and return prioritised fixes - free plan / MIT open source |
 | [SIGSHIP](https://sigship.dev/) | Go/no-go launch check for AI-built apps, 17 checks, no account needed |    
+
 
 ## Everyday Utilities
 | Tool | What it does |
