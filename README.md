@@ -50,6 +50,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [SimDrop](https://rxliuli.com/project/sim-drop/) | Puts every running iOS simulator in the Finder sidebar so you can drag files in and out - free and open source |
 | [Ceshousu Dev & Contrast Tools](https://ceshousu.com/en/collections/developer-typing-and-coding-drills/) | Free browser-based code typing speed benchmark, mechanical keyboard chatter check, and WCAG 2.2 color contrast tester |
 | [OpenDesigner](https://opendesigner.dev/) | Design token engine for AI assistants, free and open source 
+| [Offline GIF Editor](https://offlinegifeditor.com/) | Client-side browser GIF, WebP, APNG, and sprite-sheet workbench with zero uploads and Discord/Slack auto-fit compression |
 | [ZAR](https://github.com/brmmm3/zar-rs) | Rust archive format and tools with parallel Zstandard compression, commit-based history, deduplication and encryption |
 | [Weavon](https://weavon.org) | Fast drop-in Pandoc replacement for document conversion with PDF output |
 | [Daymoon](https://daymoon.ch/) | Check what ChatGPT, Claude and Cursor cannot read in your docs |
