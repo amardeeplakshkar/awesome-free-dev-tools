@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-38-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries39-orange.svg)]()
 
 > Free developer tools, no credit card. Curated, simple, and free to use - one line per entry.
 
@@ -31,6 +31,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [curlr](https://curlr-wine.vercel.app/) | Fast keyboard-first API client for macOS, Windows and Linux |   
 | [Phanera](https://www.phanera.com) | AI personas usability test your live website in real browsers and return prioritised fixes - free plan / MIT open source |
 | [SIGSHIP](https://sigship.dev/) | Go/no-go launch check for AI-built apps, 17 checks, no account needed |    
+| [arewepostquantum.com](https://arewepostquantum.com/) | Check whether a domain negotiates post-quantum TLS, with a free MCP server and JSON API |
 
 
 ## Everyday Utilities
