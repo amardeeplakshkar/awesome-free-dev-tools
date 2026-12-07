@@ -32,6 +32,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Phanera](https://www.phanera.com) | AI personas usability test your live website in real browsers and return prioritised fixes - free plan / MIT open source |
 | [SIGSHIP](https://sigship.dev/) | Go/no-go launch check for AI-built apps, 17 checks, no account needed |    
 | [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) | Inspect JSON, SDK, curl and SSE error output to distinguish authentication, quota, rate-limit and stream failures; free, no account or API requests |
+| [arewepostquantum.com](https://arewepostquantum.com/) | Check whether a domain negotiates post-quantum TLS, with a free MCP server and JSON API |
 
 
 ## Everyday Utilities
