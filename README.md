@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-43-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-44-orange.svg)]()
 
 > Free developer tools, no credit card. Curated, simple, and free to use - one line per entry.
 
@@ -35,6 +35,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [arewepostquantum.com](https://arewepostquantum.com/) | Check whether a domain negotiates post-quantum TLS, with a free MCP server and JSON API
 | [PandaProbe](https://pandaprobe.com) | open-source platform that traces, evaluates and monitors AI agents so they make fewer mistakes. | |
 | [Callhome](https://callhome.dev) | Free webhook and callback capture for coding agents over MCP - public HTTP, HTTPS and DNS endpoints with mock responses, no signup or API key. |
+| [Fencer Intel](https://intel.fencer.dev/) | Free vulnerability feed and lockfile or SBOM checker flagged with CISA KEV and EPSS - no account or API key needed |
 
 ## Everyday Utilities
 | Tool | What it does |
