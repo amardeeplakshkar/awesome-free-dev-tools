@@ -78,6 +78,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 |[4Dev](https://4dev.net)|Free converters and 100+ dev tools in the browser, no sign-up|
 | [Cody's Dev Tools](https://devtools.codystools.online/) | Free offline desktop app with 29 dev tools - formatters, converters, encoders and generators, no account |
 | [Toolbench](https://toolbench.online/) | 75 free browser dev tools for JSON, encoding, hashing and conversion, no account, nothing uploaded |
+| [SnapShrink](https://snapshrink-tools.pages.dev/) | 180+ free browser-only image tools for compressing, converting, resizing, cropping, EXIF removal and 300 DPI passport photos - no upload or sign-up |
 
 ## Code Playgrounds
 
