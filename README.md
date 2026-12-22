@@ -91,6 +91,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | Convert SRT and WebVTT subtitles bidirectionally, shift cue timestamps in milliseconds, extract indexable HTML5 `<details>` transcripts and plan WCAG 2.2 audio description gaps in the browser - no sign-up, nothing uploaded |
 | [ToolGuest](https://toolguest.com/) | 26 free client-side tools for developers and creators, YouTube transcript extractor, JSON formatter and more, no sign-up, nothing uploaded |
 | [HTMLProto](https://htmlproto.com/) | Share an HTML file or folder as a link in seconds, free forever with no sign-up |
+| [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/?shader=storm-cloud) | Read, copy and download the assembled WGSL shaders for cloud lighting and lightning, even without WebGPU |
 
 ## Code Playgrounds
 
