@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-79-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-81-orange.svg)]()
 
-> Free dev tools: 79 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 81 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
 - [API and Testing](#api-and-testing) (20)
-- [Everyday Utilities](#everyday-utilities) (48)
+- [Everyday Utilities](#everyday-utilities) (50)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (5)
 - [Related Lists](#related-lists)
@@ -93,6 +93,8 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [HTMLProto](https://htmlproto.com/) | Share an HTML file or folder as a link in seconds, free forever with no sign-up |
 | [MuseTool](https://musetool.online) | 1,092 free online tools - calculators, converters, SEO tools, image tools and text tools that run in the browser, no sign-up |
 | [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/?shader=storm-cloud) | Read, copy and download the assembled WGSL shaders for cloud lighting and lightning, even without WebGPU |
+| [UtilityHelm](https://utility.helmhubtools.com/) | 32 free browser tools for DNS, SEO, AI costs and developers, no account, most run in your browser |
+| [Toolblip](https://toolblip.com/) | 440 free developer tools in your browser, JSON, Base64, QR codes and more, no sign-up, nothing uploaded |
 
 ## Code Playgrounds
 
