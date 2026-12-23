@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-77-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-78-orange.svg)]()
 
-> Free dev tools: 77 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 78 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
 - [API and Testing](#api-and-testing) (20)
-- [Everyday Utilities](#everyday-utilities) (46)
+- [Everyday Utilities](#everyday-utilities) (47)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (5)
 - [Related Lists](#related-lists)
@@ -91,6 +91,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | Convert SRT and WebVTT subtitles bidirectionally, shift cue timestamps in milliseconds, extract indexable HTML5 `<details>` transcripts and plan WCAG 2.2 audio description gaps in the browser - no sign-up, nothing uploaded |
 | [ToolGuest](https://toolguest.com/) | 26 free client-side tools for developers and creators, YouTube transcript extractor, JSON formatter and more, no sign-up, nothing uploaded |
 | [HTMLProto](https://htmlproto.com/) | Share an HTML file or folder as a link in seconds, free forever with no sign-up |
+| [MuseTool](https://musetool.online) | 1,092 free online tools - calculators, converters, SEO tools, image tools and text tools that run in the browser, no sign-up |
 
 ## Code Playgrounds
 
