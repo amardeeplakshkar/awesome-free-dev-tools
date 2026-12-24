@@ -2,15 +2,15 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-82-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-84-orange.svg)]()
 
-> Free dev tools: 82 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 84 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
-- [API and Testing](#api-and-testing) (20)
+- [API and Testing](#api-and-testing) (22)
 - [Everyday Utilities](#everyday-utilities) (51)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (5)
@@ -41,6 +41,8 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [dl.new](https://dl.new) | Coding-agent router with a flat weekly token budget, free tier with 10M DeepSeek tokens a week and no card needed |
 | [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), 37 stateless clinical and nutrition calculator APIs, and 5 SKILL.md agent skills; free, no signup, CC-BY-4.0 |
 | [polystatus.dev](https://polystatus.dev/) | Free status page for any domain in seconds, no account needed, checks every 15 minutes |
+| [Trustline Sign](https://trustline.app/) | E-signature API and MCP server for AI agents, free plan with 3 live documents a month and no card |
+| [GrowthBook local feature flags](https://docs.growthbook.io/guides-for-agents/local-feature-flags-typescript) | Type-safe feature flags from a local flags.ts file with the open-source SDK, no account, API key or network calls |
 
 ## Everyday Utilities
 | Tool | What it does |
