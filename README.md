@@ -95,6 +95,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/?shader=storm-cloud) | Read, copy and download the assembled WGSL shaders for cloud lighting and lightning, even without WebGPU |
 | [UtilityHelm](https://utility.helmhubtools.com/) | 32 free browser tools for DNS, SEO, AI costs and developers, no account, most run in your browser |
 | [Toolblip](https://toolblip.com/) | 440 free developer tools in your browser, JSON, Base64, QR codes and more, no sign-up, nothing uploaded |
+| [HtmlDrag](https://htmldrag.com/editors) | Browser-based visual HTML editor and 100+ free client-side web and email utilities (Gmail 102 KB checker, dark mode preview, CSS inliner, accessibility checker) - no sign-up required for core tools |
 
 ## Code Playgrounds
 
