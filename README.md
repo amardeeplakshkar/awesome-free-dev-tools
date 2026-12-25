@@ -98,6 +98,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [UtilityHelm](https://utility.helmhubtools.com/) | 32 free browser tools for DNS, SEO, AI costs and developers, no account, most run in your browser |
 | [Toolblip](https://toolblip.com/) | 440 free developer tools in your browser, JSON, Base64, QR codes and more, no sign-up, nothing uploaded |
 | [HtmlDrag](https://htmldrag.com/editors) | Browser-based visual HTML editor and 100+ free client-side web and email utilities (Gmail 102 KB checker, dark mode preview, CSS inliner, accessibility checker) - no sign-up required for core tools |
+| [RedactMint](https://redactmint.pages.dev/) | Redact emails, API keys, JWTs, credit cards, SSNs, logs, CSVs and .env files before pasting into ChatGPT or Claude, with local reversible restore - 100% in-browser, zero uploads, no sign-up |
 
 ## Code Playgrounds
 
