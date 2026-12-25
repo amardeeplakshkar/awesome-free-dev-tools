@@ -2,15 +2,15 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-85-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-89-orange.svg)]()
 
-> Free dev tools: 85 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 89 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
-- [API and Testing](#api-and-testing) (22)
+- [API and Testing](#api-and-testing) (26)
 - [Everyday Utilities](#everyday-utilities) (52)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (5)
@@ -43,6 +43,10 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [polystatus.dev](https://polystatus.dev/) | Free status page for any domain in seconds, no account needed, checks every 15 minutes |
 | [Trustline Sign](https://trustline.app/) | E-signature API and MCP server for AI agents, free plan with 3 live documents a month and no card |
 | [GrowthBook local feature flags](https://docs.growthbook.io/guides-for-agents/local-feature-flags-typescript) | Type-safe feature flags from a local flags.ts file with the open-source SDK, no account, API key or network calls |
+| [Firecrawl Keyless](https://www.firecrawl.dev/) | Search, scrape and interact with the web with no API key or account, free within a daily per-IP cap |
+| [Agentrail](https://www.agentrail.co/) | Analytics, evals and access control for the AI agents using your product, free forever plan with 1M events a month and no card |
+| [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp) | Free MIT MCP server that lets AI assistants use Gmail, Drive, Calendar, Docs and Sheets with your own Google OAuth client |
+| [Pentest Swarm AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | Free AGPL self-hosted AI pentester that exploits and proves web app and API findings, runs on your own model or local Ollama |
 
 ## Everyday Utilities
 | Tool | What it does |
