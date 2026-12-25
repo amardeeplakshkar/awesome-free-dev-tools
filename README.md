@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-84-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-85-orange.svg)]()
 
-> Free dev tools: 84 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 85 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
 - [API and Testing](#api-and-testing) (22)
-- [Everyday Utilities](#everyday-utilities) (51)
+- [Everyday Utilities](#everyday-utilities) (52)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (5)
 - [Related Lists](#related-lists)
@@ -84,7 +84,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Toolbench](https://toolbench.online/) | 75 free browser dev tools for JSON, encoding, hashing and conversion, no account, nothing uploaded |
 | [ToolsDock JSON Formatter](https://toolsdock.online/en/tools/json-formatter-validator) | Format and validate JSON in the browser, no account |
 | [Freebuff](https://freebuff.com) | Free unlimited AI coding agent on desktop, terminal and browser, no credit card or API key |
-| [EveryTool.One](https://everytool.one) | 10,606 free browser tools across 12 categories including 2,840 developer tools, no sign-up, no daily limit, nothing uploaded, works offline |
+| [EveryTool.One](https://everytool.one) | 10,606 free browser tools across 12 categories including 2,850 developer tools, no sign-up, no daily limit, nothing uploaded, works offline |
 | [Toolstack](https://tools.wordtk.com) | 111 free bilingual browser tools for JSON, encoding, text, images and PDF, no sign-up, nothing uploaded |
 | [IAP Screenshot Check](https://iapscreenshot.com/) | Client-side App Store IAP review screenshot dimension validator — zero upload, no signup, free |
 | [Tools360Pro PDF to Excel Converter](https://tools360pro.com/tools/pdf-to-excel.html) | Convert PDF tables to a real .xlsx file in the browser, with a preview editor to fix cells, free, no sign-up |
