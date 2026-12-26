@@ -2,15 +2,15 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-89-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-90-orange.svg)]()
 
-> Free dev tools: 89 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 90 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
-- [API and Testing](#api-and-testing) (26)
+- [API and Testing](#api-and-testing) (27)
 - [Everyday Utilities](#everyday-utilities) (52)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (5)
@@ -47,6 +47,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Agentrail](https://www.agentrail.co/) | Analytics, evals and access control for the AI agents using your product, free forever plan with 1M events a month and no card |
 | [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp) | Free MIT MCP server that lets AI assistants use Gmail, Drive, Calendar, Docs and Sheets with your own Google OAuth client |
 | [Pentest Swarm AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | Free AGPL self-hosted AI pentester that exploits and proves web app and API findings, runs on your own model or local Ollama |
+| [AI Cost Query](https://aicostquery.com) | One JSON API for current AI model prices with sources, free beta with no API key needed |
 
 ## Everyday Utilities
 | Tool | What it does |
