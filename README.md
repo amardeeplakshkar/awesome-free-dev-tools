@@ -108,8 +108,8 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [RedactMint](https://redactmint.pages.dev/) | Redact emails, API keys, JWTs, credit cards, SSNs, logs, CSVs and .env files before pasting into ChatGPT or Claude, with local reversible restore - 100% in-browser, zero uploads, no sign-up |
 | [DevPocketKnife](https://devpocketknife.com/) | Free browser tools for JSON, JWT, regex, images and PDFs, no sign-up, nothing uploaded, works offline |
 | [DevBench](https://www.devbench.co.in/) | 190+ free browser developer tools for JSON, JWT, regex, hashing and PDFs, no sign-up, nothing uploaded |
-| [ChainKit](https://chainkit-2bz.pages.dev/) | Free browser utilities for Ethereum and EVM developers - unit conversion, gas cost estimates, Keccak-256, function selectors, EIP-55 checksums and ABI formatting, no sign-up and no wallet
-connection |
+| [ChainKit](https://chainkit-2bz.pages.dev/) | Free browser utilities for Ethereum and EVM developers - unit conversion, gas cost estimates, Keccak-256, function selectors, EIP-55 checksums and ABI formatting, no sign-up and no wallet connection |
+| [Zetrenoid](https://zetrenoid.com/) | Free tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no sign-up |
 | [ReMynd](https://remyndai.com) | Local photographic memory for your computer and AI agents - capture, search and ask questions about your screen history on the free plan, works with Claude Code, Codex and MCP. |
 
 ## Code Playgrounds
