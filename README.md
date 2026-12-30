@@ -112,6 +112,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Zetrenoid](https://zetrenoid.com/) | Free tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no sign-up |
 | [ReMynd](https://remyndai.com) | Local photographic memory for your computer and AI agents - capture, search and ask questions about your screen history on the free plan, works with Claude Code, Codex and MCP. |
 | [AI Crawler Checker](https://staila.app/ai-crawler-checker?utm_source=github-freedevtools&utm_medium=github&utm_campaign=staila) | Paste a domain and see whether robots.txt lets the ChatGPT, Claude and Gemini crawlers in, free, no sign-up |
+| [AssetTrail](https://xming5432-collab.github.io/assettrail/) | Check a build folder or ZIP for missing files and broken deployment paths locally in your browser |
 
 ## Code Playgrounds
 | Tool | What itdoes |
