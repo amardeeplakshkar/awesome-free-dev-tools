@@ -2,18 +2,18 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-99-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-101-orange.svg)]()
 
-> Free dev tools: 99 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 101 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
 - [API and Testing](#api-and-testing) (29)
-- [Everyday Utilities](#everyday-utilities) (59)
+- [Everyday Utilities](#everyday-utilities) (60)
 - [Code Playgrounds](#code-playgrounds) (6)
-- [Databases and Infra](#databases-and-infra) (5)
+- [Databases and Infra](#databases-and-infra) (6)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -113,7 +113,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [ReMynd](https://remyndai.com) | Local photographic memory for your computer and AI agents - capture, search and ask questions about your screen history on the free plan, works with Claude Code, Codex and MCP. |
 | [AI Crawler Checker](https://staila.app/ai-crawler-checker) | Paste a domain and see whether robots.txt lets the ChatGPT, Claude and Gemini crawlers in, free, no sign-up |
 | [AssetTrail](https://xming5432-collab.github.io/assettrail/) | Check a build folder or ZIP for missing files and broken deployment paths locally in your browser | 
-|[TryToolz](https://trytoolz.com/)|358+ free browser-based utilities for developers, SEO, PDF, image and everyday tasks, no sign-up|
+| [TryToolz](https://trytoolz.com/) | Free browser-based utilities for developers, SEO, PDF, image and everyday tasks, no sign-up |
 
 ## Code Playgrounds
 | Tool | What itdoes |
@@ -133,7 +133,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Strict](https://strict.ai) | Turn spare Mac and Linux machines into self-hosted GitHub Actions runners, free forever |
 | [Tallhorn](https://tallhorn.app) | Native MongoDB client for Mac - free version with document browser, queries, pipelines and explain plans, no account |
 | [Postbird](https://postbirdapp.com) | Lightweight open-source PostgreSQL GUI for Mac, Windows and Linux with an AI SQL assistant, free MIT with no account |
-| [12happy](https://www.12hpy.com/free-uptime-monitoring?utm_source=awesome-free-dev-tools&utm_medium=github-list) | Uptime monitoring for websites, APIs and servers - free plan with 50 monitors checked every 5 minutes, alerts and a status page, no card required |
+| [12happy](https://www.12hpy.com/free-uptime-monitoring) | Uptime monitoring for websites, APIs and servers - free plan with 50 monitors checked every 5 minutes, alerts and a status page, no card required |
 
 ## Related Lists
 
