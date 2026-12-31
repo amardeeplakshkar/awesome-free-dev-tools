@@ -132,6 +132,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Strict](https://strict.ai) | Turn spare Mac and Linux machines into self-hosted GitHub Actions runners, free forever |
 | [Tallhorn](https://tallhorn.app) | Native MongoDB client for Mac - free version with document browser, queries, pipelines and explain plans, no account |
 | [Postbird](https://postbirdapp.com) | Lightweight open-source PostgreSQL GUI for Mac, Windows and Linux with an AI SQL assistant, free MIT with no account |
+| [12happy](https://www.12hpy.com/free-uptime-monitoring?utm_source=awesome-free-dev-tools&utm_medium=github-list) | Uptime monitoring for websites, APIs and servers - free plan with 50 monitors checked every 5 minutes, alerts and a status page, no card required |
 
 ## Related Lists
 
