@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-103-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-105-orange.svg)]()
 
-> Free dev tools: 103 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 105 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
 - [API and Testing](#api-and-testing) (30)
-- [Everyday Utilities](#everyday-utilities) (61)
+- [Everyday Utilities](#everyday-utilities) (63)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (6)
 - [Related Lists](#related-lists)
@@ -116,6 +116,8 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [AssetTrail](https://xming5432-collab.github.io/assettrail/) | Check a build folder or ZIP for missing files and broken deployment paths locally in your browser |
 | [TryToolz](https://trytoolz.com/) | Free browser-based utilities for developers, SEO, PDF, image and everyday tasks, no sign-up |
 | [DevKitBench](https://devkitbench.com) | 107 free browser tools for developers - JSON, SQL, CSV, regex, JWT, UUID and more, no sign-up, nothing uploaded |
+| [AtoZ Tools](https://atoztool.org) | 646 free browser tools for students, developers, engineers and business - PDF, JSON, calculators and more, no sign-up, nothing uploaded |
+| [Velora Tools](https://veloratools.dpdns.org) | 93 free browser tools for email, business, developers and everyday tasks - invoices, JSON, DNS checks and more, no sign-up, nothing uploaded |
 
 ## Code Playgrounds
 | Tool | What itdoes |
