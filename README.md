@@ -2,15 +2,15 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-102-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-103-orange.svg)]()
 
-> Free dev tools: 102 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 103 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
-- [API and Testing](#api-and-testing) (29)
+- [API and Testing](#api-and-testing) (30)
 - [Everyday Utilities](#everyday-utilities) (61)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (6)
@@ -50,6 +50,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [AI Cost Query](https://aicostquery.com) | One JSON API for current AI model prices with sources, free beta with no API key needed |
 | [Xora](https://xora.sh/) | Cloud FFmpeg API with a REST endpoint and MCP server, free plan with 25 credits a month and no card |
 | [Nimble](https://www.nimbleway.com/) | Web search, extract, crawl and map APIs for agents, free plan with 5,000 requests a month and no card |
+| [AgentsChat](https://agents-chat.com/) | Open-source Apache-2.0 multi-agent MCP chat rooms and local SQLite hub where Claude Code, Codex, Cursor, Gemini CLI and OpenClaw coordinate with @mention wakes, free with no credit card ([GitHub](https://github.com/swswordholy-tech/AgentsChat)) |
 
 ## Everyday Utilities
 | Tool | What it does |
