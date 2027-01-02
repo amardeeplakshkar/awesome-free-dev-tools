@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-106-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-108-orange.svg)]()
 
-> Free dev tools: 106 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 108 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
 - [API and Testing](#api-and-testing) (30)
-- [Everyday Utilities](#everyday-utilities) (63)
+- [Everyday Utilities](#everyday-utilities) (65)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (7)
 - [Related Lists](#related-lists)
@@ -118,6 +118,8 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [DevKitBench](https://devkitbench.com) | 107 free browser tools for developers - JSON, SQL, CSV, regex, JWT, UUID and more, no sign-up, nothing uploaded |
 | [AtoZ Tools](https://atoztool.org) | 646 free browser tools for students, developers, engineers and business - PDF, JSON, calculators and more, no sign-up, nothing uploaded |
 | [Velora Tools](https://veloratools.dpdns.org) | 93 free browser tools for email, business, developers and everyday tasks - invoices, JSON, DNS checks and more, no sign-up, nothing uploaded |
+| [HandyUtil](https://handyutil.com/) | 112 free browser tools for JSON, PDF, SEO, DNS and more, no sign-up, nothing uploaded |
+| [Kitforge](https://tools.buildverse.dev/) | 2,000+ free browser tools for PDF, images, text, code and calculations, no sign-up, most run on your device |
 
 ## Code Playgrounds
 | Tool | What itdoes |
