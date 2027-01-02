@@ -113,6 +113,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Zetrenoid](https://zetrenoid.com/) | Free tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no sign-up |
 | [ReMynd](https://remyndai.com) | Local photographic memory for your computer and AI agents - capture, search and ask questions about your screen history on the free plan, works with Claude Code, Codex and MCP. |
 | [AI Crawler Checker](https://staila.app/ai-crawler-checker) | Paste a domain and see whether robots.txt lets the ChatGPT, Claude and Gemini crawlers in, free, no sign-up |
+| [EntitySignal llms.txt Validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator) | Free MIT zero-dependency Python CLI and GitHub Action validating /llms.txt, RFC 9309 AI crawler rules, non-JS H1/JSON-LD, plus starter templates |
 | [AssetTrail](https://xming5432-collab.github.io/assettrail/) | Check a build folder or ZIP for missing files and broken deployment paths locally in your browser |
 | [TryToolz](https://trytoolz.com/) | Free browser-based utilities for developers, SEO, PDF, image and everyday tasks, no sign-up |
 | [DevKitBench](https://devkitbench.com) | 107 free browser tools for developers - JSON, SQL, CSV, regex, JWT, UUID and more, no sign-up, nothing uploaded |
