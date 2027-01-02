@@ -138,6 +138,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Tallhorn](https://tallhorn.app) | Native MongoDB client for Mac - free version with document browser, queries, pipelines and explain plans, no account |
 | [Postbird](https://postbirdapp.com) | Lightweight open-source PostgreSQL GUI for Mac, Windows and Linux with an AI SQL assistant, free MIT with no account |
 | [12happy](https://www.12hpy.com/free-uptime-monitoring) | Uptime monitoring for websites, APIs and servers - free plan with 50 monitors checked every 5 minutes, alerts and a status page, no card required |
+| [Zipline](https://zipline.fast) | Hosted Linux runners for GitHub Actions jobs, free plan with 12,000 vCPU-minutes a month and no card |
 
 ## Related Lists
 
