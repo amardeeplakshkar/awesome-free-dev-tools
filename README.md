@@ -2,9 +2,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-105-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-106-orange.svg)]()
 
-> Free dev tools: 105 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 106 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
@@ -13,7 +13,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 - [API and Testing](#api-and-testing) (30)
 - [Everyday Utilities](#everyday-utilities) (63)
 - [Code Playgrounds](#code-playgrounds) (6)
-- [Databases and Infra](#databases-and-infra) (6)
+- [Databases and Infra](#databases-and-infra) (7)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
